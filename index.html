@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mozart AI Learning Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="header">
+
+            <div class="brand">
+
+                <span class="brand-name">monocept</span>
+
+                <div>
+                    <h2>Mozart AI Assistant</h2>
+                    <p>Your learning companion</p>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+
+            <!-- Welcome Section -->
+            <div class="welcome-section">
+
+                <h1>Welcome to Mozart AI Assistant</h1>
+
+                <p>
+                    Your personal learning guide to understanding
+                    Mozart products, workflows and terminology.
+                </p>
+
+            </div>
+
+            <!-- Suggested Questions -->
+            <section class="suggestions">
+
+                <h3>What would you like to learn today?</h3>
+
+                <div class="suggestion-grid">
+
+                    <button class="suggestion-card">
+                        <span>📚</span>
+                        <h4>Mozart Fundamentals</h4>
+                        <p>Understand the Mozart platform</p>
+                    </button>
+
+                    <button class="suggestion-card">
+                        <span>📦</span>
+                        <h4>Product Knowledge</h4>
+                        <p>Learn about Mozart products</p>
+                    </button>
+
+                    <button class="suggestion-card">
+                        <span>🔄</span>
+                        <h4>Workflows</h4>
+                        <p>Understand product processes</p>
+                    </button>
+
+                    <button class="suggestion-card">
+                        <span>💡</span>
+                        <h4>Explain Simply</h4>
+                        <p>Understand difficult concepts</p>
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- Chat Messages -->
+            <section class="chat-messages" id="chatMessages">
+
+                <div class="bot-message">
+
+                    Hello! I'm Mozart AI Assistant.
+
+                    Ask me anything about Mozart products
+                    and I'll help you understand them.
+
+                </div>
+
+            </section>
+
+            <!-- Chat Input -->
+            <div class="chat-input-area">
+
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask anything about Mozart..."
+                    autocomplete="off"
+                >
+
+                <button id="sendButton">Send</button>
+
+            </div>
+
+            <!-- Footer -->
+            <p class="footer-note">
+                Mozart AI Learning Assistant | Built for learning
+            </p>
+
+        </main>
+
+    </div>
+
+    <!-- HTML Sanitization Library -->
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.3.1/dist/purify.min.js"></script>
+
+    <!-- Markdown Formatting Library -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <!-- Mermaid Flowchart Library -->
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+
+    <!-- Main Application JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+

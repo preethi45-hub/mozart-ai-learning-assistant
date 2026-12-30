@@ -1,0 +1,403 @@
+
+/* ======================================
+   MOZART AI LEARNING ASSISTANT
+   MAIN STYLESHEET
+====================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #F4F6FA;
+    color: #253047;
+}
+
+/* ======================================
+   MAIN CONTAINER
+====================================== */
+
+.app-container {
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* ======================================
+   HEADER
+====================================== */
+
+.header {
+    background: #FFFFFF;
+    border-bottom: 1px solid #E5E9F0;
+    padding: 18px 6%;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.brand-name {
+    font-size: 23px;
+    font-weight: 800;
+    color: #E87532;
+    letter-spacing: 1px;
+}
+
+.brand h2 {
+    font-size: 20px;
+    color: #183B66;
+}
+
+.brand p {
+    font-size: 13px;
+    color: #7B8494;
+    margin-top: 4px;
+}
+
+/* ======================================
+   CHAT CONTAINER
+====================================== */
+
+.chat-container {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 30px;
+    background: #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(20, 40, 70, 0.06);
+}
+
+/* ======================================
+   WELCOME SECTION
+====================================== */
+
+.welcome-section {
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.welcome-section h1 {
+    font-size: 29px;
+    color: #183B66;
+    margin-bottom: 12px;
+}
+
+.welcome-section p {
+    color: #748094;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* ======================================
+   SUGGESTIONS
+====================================== */
+
+.suggestions {
+    margin: 25px 0;
+}
+
+.suggestions h3 {
+    font-size: 17px;
+    margin-bottom: 18px;
+    color: #34435B;
+}
+
+.suggestion-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.suggestion-card {
+    background: #FFFFFF;
+    border: 1px solid #E1E7F0;
+    border-radius: 12px;
+    padding: 18px 12px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.suggestion-card:hover {
+    border-color: #3975B9;
+    background: #F5F8FF;
+    transform: translateY(-3px);
+}
+
+.suggestion-card span {
+    font-size: 24px;
+}
+
+.suggestion-card h4 {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #183B66;
+}
+
+.suggestion-card p {
+    margin-top: 7px;
+    font-size: 12px;
+    color: #7B8494;
+    line-height: 1.5;
+}
+
+/* ======================================
+   CHAT MESSAGES
+====================================== */
+
+.chat-messages {
+    margin-top: 30px;
+    padding: 20px 0;
+    min-height: 150px;
+    max-height: 650px;
+    overflow-y: auto;
+}
+
+.bot-message,
+.user-message {
+    padding: 17px 20px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    font-size: 14px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.bot-message {
+    background: #F5F7FB;
+    border: 1px solid #E7EAF0;
+    color: #34435B;
+    max-width: 100%;
+}
+
+.user-message {
+    background: #183B66;
+    color: #FFFFFF;
+    margin-left: auto;
+    max-width: 75%;
+}
+
+/* ======================================
+   MARKDOWN CONTENT
+====================================== */
+
+.bot-message h1,
+.bot-message h2,
+.bot-message h3,
+.bot-message h4 {
+    color: #183B66;
+    margin: 18px 0 10px;
+}
+
+.bot-message p {
+    margin-bottom: 12px;
+}
+
+.bot-message ul,
+.bot-message ol {
+    padding-left: 25px;
+    margin: 12px 0;
+}
+
+.bot-message li {
+    margin-bottom: 7px;
+}
+
+.bot-message strong {
+    color: #183B66;
+}
+
+.bot-message code {
+    background: #E9EEF6;
+    padding: 3px 6px;
+    border-radius: 4px;
+}
+
+/* ======================================
+   PROFESSIONAL MERMAID FLOWCHART
+====================================== */
+
+.bot-message .mermaid-wrapper {
+    width: 100%;
+    margin: 24px 0;
+    padding: 25px 15px;
+    background: #FFFFFF;
+    border: 1px solid #DCE4EF;
+    border-radius: 16px;
+    overflow-x: auto;
+    box-shadow: 0 4px 15px rgba(20, 40, 70, 0.05);
+}
+
+.bot-message .mermaid {
+    display: flex;
+    justify-content: center;
+    min-width: 100%;
+}
+
+/* Process boxes */
+
+.bot-message .mermaid .node rect {
+    fill: #EAF2FF !important;
+    stroke: #3975B9 !important;
+    stroke-width: 2px !important;
+    rx: 10px;
+    ry: 10px;
+}
+
+/* Decision boxes */
+
+.bot-message .mermaid .node polygon {
+    fill: #FFF0CC !important;
+    stroke: #D69E28 !important;
+    stroke-width: 2px !important;
+}
+
+/* Circle nodes */
+
+.bot-message .mermaid .node circle {
+    fill: #17365D !important;
+    stroke: #17365D !important;
+}
+
+/* Text inside nodes */
+
+.bot-message .mermaid .nodeLabel {
+    color: #17365D !important;
+    font-weight: 600 !important;
+}
+
+/* Connecting arrows */
+
+.bot-message .mermaid .flowchart-link {
+    stroke: #64748B !important;
+    stroke-width: 2px !important;
+}
+
+/* Arrow labels */
+
+.bot-message .mermaid .edgeLabel {
+    background-color: #FFFFFF !important;
+    color: #334155 !important;
+}
+
+/* SVG sizing */
+
+.bot-message .mermaid svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ======================================
+   CHAT INPUT
+====================================== */
+
+.chat-input-area {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.chat-input-area input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #DCE2EB;
+    border-radius: 9px;
+    font-size: 14px;
+    outline: none;
+}
+
+.chat-input-area input:focus {
+    border-color: #3975B9;
+}
+
+.chat-input-area button {
+    background: #E87532;
+    color: #FFFFFF;
+    border: none;
+    padding: 0 28px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.chat-input-area button:hover {
+    background: #CF6225;
+}
+
+.chat-input-area button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ======================================
+   FOOTER
+====================================== */
+
+.footer-note {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 12px;
+    color: #9AA3B2;
+}
+
+/* ======================================
+   SCROLLBAR
+====================================== */
+
+.bot-message .mermaid-wrapper::-webkit-scrollbar {
+    height: 7px;
+}
+
+.bot-message .mermaid-wrapper::-webkit-scrollbar-thumb {
+    background: #C5D0DF;
+    border-radius: 10px;
+}
+
+/* ======================================
+   RESPONSIVE DESIGN
+====================================== */
+
+@media (max-width: 800px) {
+
+    .suggestion-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .chat-container {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .welcome-section h1 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .suggestion-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .chat-input-area {
+        flex-direction: column;
+    }
+
+    .chat-input-area button {
+        padding: 14px;
+    }
+
+    .user-message {
+        max-width: 90%;
+    }
+
+    .bot-message .mermaid-wrapper {
+        padding: 12px 6px;
+    }
+}
